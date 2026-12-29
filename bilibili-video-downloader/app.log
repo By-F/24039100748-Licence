@@ -1,0 +1,179 @@
+2025-12-27 12:16:10 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:16:10 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2025-12-27 12:16:10 - BilibiliDownloader - INFO - 版本: 1.0.0
+2025-12-27 12:16:10 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:16:11 - BilibiliDownloader - INFO - 播放列表文件不存在，创建新的数据结构
+2025-12-27 12:16:11 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:16:11 - BilibiliDownloader - INFO - 播放列表文件不存在，创建新的数据结构
+2025-12-27 12:16:11 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:16:11 - BilibiliDownloader - INFO - 刷新播放列表，共 0 个
+2025-12-27 12:16:11 - BilibiliDownloader - INFO - 主窗口初始化完成
+2025-12-27 12:16:11 - BilibiliDownloader - INFO - 主窗口已显示
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 版本: 1.0.0
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 播放列表文件不存在，创建新的数据结构
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 播放列表文件不存在，创建新的数据结构
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 刷新播放列表，共 0 个
+2025-12-27 12:16:55 - BilibiliDownloader - INFO - 主窗口初始化完成
+2025-12-27 12:16:56 - BilibiliDownloader - INFO - 主窗口已显示
+2025-12-27 12:17:28 - BilibiliDownloader - INFO - 搜索视频: 关键词=二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 页码=1
+2025-12-27 12:17:29 - BilibiliDownloader - INFO - 搜索完成，找到 20 个视频
+2025-12-27 12:17:29 - BilibiliDownloader - INFO - API客户端已关闭
+2025-12-27 12:19:35 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:19:35 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2025-12-27 12:19:35 - BilibiliDownloader - INFO - 版本: 1.0.0
+2025-12-27 12:19:35 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:19:36 - BilibiliDownloader - INFO - 播放列表文件不存在，创建新的数据结构
+2025-12-27 12:19:36 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:19:36 - BilibiliDownloader - INFO - 播放列表文件不存在，创建新的数据结构
+2025-12-27 12:19:36 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:19:36 - BilibiliDownloader - INFO - 刷新播放列表，共 0 个
+2025-12-27 12:19:36 - BilibiliDownloader - INFO - 主窗口初始化完成
+2025-12-27 12:19:36 - BilibiliDownloader - INFO - 主窗口已显示
+2025-12-27 12:19:45 - BilibiliDownloader - INFO - 搜索视频: 关键词=二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 页码=1
+2025-12-27 12:19:46 - BilibiliDownloader - INFO - 搜索完成，找到 20 个视频
+2025-12-27 12:19:46 - BilibiliDownloader - INFO - API客户端已关闭
+2025-12-27 12:19:46 - BilibiliDownloader - INFO - 搜索完成: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 找到 20 个视频
+2025-12-27 12:19:57 - BilibiliDownloader - INFO - 播放列表保存成功
+2025-12-27 12:19:57 - BilibiliDownloader - INFO - 成功创建播放列表: 我的收藏
+2025-12-27 12:20:06 - BilibiliDownloader - INFO - 添加下载任务: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:20:06 - BilibiliDownloader - INFO - 开始下载视频: URL=BV1GDWMz9EXU, 保存路径=downloads
+2025-12-27 12:20:06 - BilibiliDownloader - INFO - 添加视频到下载队列: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:20:06 - BilibiliDownloader - INFO - 保存到: downloads\二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C_C++实现).mp4
+2025-12-27 12:20:06 - BilibiliDownloader - ERROR - 下载请求异常: Invalid URL 'BV1GDWMz9EXU': No scheme supplied. Perhaps you meant https://BV1GDWMz9EXU?
+2025-12-27 12:20:31 - BilibiliDownloader - INFO - 添加下载任务: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:20:31 - BilibiliDownloader - INFO - 添加视频到下载队列: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:20:31 - BilibiliDownloader - INFO - 开始下载视频: URL=BV1GDWMz9EXU, 保存路径=downloads
+2025-12-27 12:20:31 - BilibiliDownloader - INFO - 保存到: downloads\二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C_C++实现).mp4
+2025-12-27 12:20:31 - BilibiliDownloader - ERROR - 下载请求异常: Invalid URL 'BV1GDWMz9EXU': No scheme supplied. Perhaps you meant https://BV1GDWMz9EXU?
+2025-12-27 12:21:34 - BilibiliDownloader - INFO - 程序退出
+2025-12-27 12:21:34 - BilibiliDownloader - INFO - 程序退出，退出码: 0
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 版本: 1.0.0
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2025-12-27 12:21:39 - BilibiliDownloader - INFO - 主窗口初始化完成
+2025-12-27 12:21:40 - BilibiliDownloader - INFO - 主窗口已显示
+2025-12-27 12:21:51 - BilibiliDownloader - INFO - 搜索视频: 关键词=二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 页码=1
+2025-12-27 12:21:52 - BilibiliDownloader - INFO - 搜索完成，找到 20 个视频
+2025-12-27 12:21:53 - BilibiliDownloader - INFO - API客户端已关闭
+2025-12-27 12:21:53 - BilibiliDownloader - INFO - 搜索完成: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 找到 20 个视频
+2025-12-27 12:21:55 - BilibiliDownloader - INFO - 添加下载任务: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:21:55 - BilibiliDownloader - INFO - 开始下载视频: URL=https://www.bilibili.com/video/BV1GDWMz9EXU, 保存路径=downloads
+2025-12-27 12:21:55 - BilibiliDownloader - INFO - 添加视频到下载队列: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:21:55 - BilibiliDownloader - INFO - 保存到: downloads\二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C_C++实现).mp4
+2025-12-27 12:21:55 - BilibiliDownloader - WARNING - HEAD请求失败，尝试GET请求获取文件信息
+2025-12-27 12:21:56 - BilibiliDownloader - WARNING - 无法获取文件大小，继续下载
+2025-12-27 12:21:56 - BilibiliDownloader - INFO - 文件大小: 0.00 B
+2025-12-27 12:21:57 - BilibiliDownloader - INFO - 下载完成: downloads\二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C_C++实现).mp4
+2025-12-27 12:22:40 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2025-12-27 12:27:08 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:27:08 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2025-12-27 12:27:08 - BilibiliDownloader - INFO - 版本: 1.0.0
+2025-12-27 12:27:08 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:27:09 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:27:09 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:27:09 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:27:09 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:27:09 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2025-12-27 12:27:09 - BilibiliDownloader - INFO - 主窗口初始化完成
+2025-12-27 12:27:10 - BilibiliDownloader - INFO - 主窗口已显示
+2025-12-27 12:27:15 - BilibiliDownloader - INFO - 搜索视频: 关键词=二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 页码=1
+2025-12-27 12:27:16 - BilibiliDownloader - INFO - 搜索完成，找到 20 个视频
+2025-12-27 12:27:16 - BilibiliDownloader - INFO - API客户端已关闭
+2025-12-27 12:27:16 - BilibiliDownloader - INFO - 搜索完成: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 找到 20 个视频
+2025-12-27 12:27:19 - BilibiliDownloader - INFO - 添加下载任务: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:27:19 - BilibiliDownloader - INFO - 开始下载视频: URL=https://www.bilibili.com/video/BV1GDWMz9EXU, 保存路径=downloads
+2025-12-27 12:27:19 - BilibiliDownloader - INFO - 添加视频到下载队列: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:27:21 - BilibiliDownloader - INFO - 下载进度: 1.2%, 速度: 4.74 MB/s
+2025-12-27 12:27:21 - BilibiliDownloader - INFO - 下载进度: 19.6%, 速度: 3.13 MB/s
+2025-12-27 12:27:21 - BilibiliDownloader - INFO - 下载完成，开始合并视频和音频...
+2025-12-27 12:27:21 - BilibiliDownloader - INFO - 下载完成，耗时: 2.29秒
+2025-12-27 12:27:24 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2025-12-27 12:32:51 - BilibiliDownloader - INFO - 程序退出
+2025-12-27 12:32:51 - BilibiliDownloader - INFO - 程序退出，退出码: 0
+2025-12-27 12:47:09 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:47:09 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2025-12-27 12:47:09 - BilibiliDownloader - INFO - 版本: 1.0.0
+2025-12-27 12:47:09 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:47:10 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:47:10 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:47:10 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:47:10 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:47:10 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2025-12-27 12:47:10 - BilibiliDownloader - INFO - 主窗口初始化完成
+2025-12-27 12:47:10 - BilibiliDownloader - INFO - 主窗口已显示
+2025-12-27 12:47:27 - BilibiliDownloader - INFO - 搜索视频: 关键词=二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 页码=1
+2025-12-27 12:47:27 - BilibiliDownloader - INFO - 搜索完成，找到 20 个视频
+2025-12-27 12:47:27 - BilibiliDownloader - INFO - API客户端已关闭
+2025-12-27 12:47:27 - BilibiliDownloader - INFO - 搜索完成: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 找到 20 个视频
+2025-12-27 12:47:31 - BilibiliDownloader - INFO - 添加下载任务: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:47:31 - BilibiliDownloader - INFO - 开始下载视频: URL=https://www.bilibili.com/video/BV1GDWMz9EXU, 保存路径=downloads
+2025-12-27 12:47:31 - BilibiliDownloader - INFO - 添加视频到下载队列: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现)
+2025-12-27 12:47:33 - BilibiliDownloader - INFO - 下载进度: 1.2%, 速度: 0.48 MB/s
+2025-12-27 12:47:33 - BilibiliDownloader - INFO - 下载进度: 19.6%, 速度: 2.32 MB/s
+2025-12-27 12:47:33 - BilibiliDownloader - INFO - 下载完成，开始合并视频和音频...
+2025-12-27 12:47:33 - BilibiliDownloader - INFO - 下载完成，耗时: 2.57秒
+2025-12-27 12:49:56 - BilibiliDownloader - INFO - 程序退出
+2025-12-27 12:49:56 - BilibiliDownloader - INFO - 程序退出，退出码: 0
+2025-12-27 12:50:29 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:50:29 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2025-12-27 12:50:29 - BilibiliDownloader - INFO - 版本: 1.0.0
+2025-12-27 12:50:29 - BilibiliDownloader - INFO - ==================================================
+2025-12-27 12:50:30 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:50:30 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:50:30 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2025-12-27 12:50:30 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2025-12-27 12:50:30 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2025-12-27 12:50:30 - BilibiliDownloader - INFO - 主窗口初始化完成
+2025-12-27 12:50:30 - BilibiliDownloader - INFO - 主窗口已显示
+2025-12-27 12:50:33 - BilibiliDownloader - INFO - 搜索视频: 关键词=二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 页码=1
+2025-12-27 12:50:34 - BilibiliDownloader - INFO - 搜索完成，找到 20 个视频
+2025-12-27 12:50:34 - BilibiliDownloader - INFO - API客户端已关闭
+2025-12-27 12:50:34 - BilibiliDownloader - INFO - 搜索完成: 二叉搜索树(二叉排序树)代码 - 查找, 插入, 构建(C/C++实现), 找到 20 个视频
+2025-12-27 12:51:07 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2025-12-27 12:51:12 - BilibiliDownloader - INFO - 程序退出
+2025-12-27 12:51:12 - BilibiliDownloader - INFO - 程序退出，退出码: 0
+2026-04-13 20:18:05 - BilibiliDownloader - INFO - ==================================================
+2026-04-13 20:18:05 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2026-04-13 20:18:05 - BilibiliDownloader - INFO - 版本: 1.0.0
+2026-04-13 20:18:05 - BilibiliDownloader - INFO - ==================================================
+2026-04-13 20:18:07 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2026-04-13 20:18:07 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2026-04-13 20:18:07 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2026-04-13 20:18:07 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2026-04-13 20:18:07 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2026-04-13 20:18:07 - BilibiliDownloader - INFO - 主窗口初始化完成
+2026-04-13 20:18:08 - BilibiliDownloader - INFO - 主窗口已显示
+2026-04-13 20:18:18 - BilibiliDownloader - INFO - 搜索视频: 关键词=高等, 页码=1
+2026-04-13 20:18:18 - BilibiliDownloader - INFO - 搜索完成，找到 20 个视频
+2026-04-13 20:18:18 - BilibiliDownloader - INFO - API客户端已关闭
+2026-04-13 20:18:18 - BilibiliDownloader - INFO - 搜索完成: 高等, 找到 20 个视频
+2026-04-13 20:18:38 - BilibiliDownloader - INFO - 开始下载视频: URL=https://www.bilibili.com/video/BV1sV4y1f73n, 保存路径=downloads
+2026-04-13 20:18:38 - BilibiliDownloader - INFO - 添加下载任务: 高等脱下防护服，拆掉最后一颗雷公雷，雷里有张纸条
+2026-04-13 20:18:38 - BilibiliDownloader - INFO - 添加视频到下载队列: 高等脱下防护服，拆掉最后一颗雷公雷，雷里有张纸条
+2026-04-13 20:18:40 - BilibiliDownloader - ERROR - 下载失败: [0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+2026-04-13 20:19:07 - BilibiliDownloader - INFO - 程序退出
+2026-04-13 20:19:07 - BilibiliDownloader - INFO - 程序退出，退出码: 0
+2026-04-13 20:51:24 - BilibiliDownloader - INFO - ==================================================
+2026-04-13 20:51:24 - BilibiliDownloader - INFO - 启动 B站视频下载器
+2026-04-13 20:51:24 - BilibiliDownloader - INFO - 版本: 1.0.0
+2026-04-13 20:51:24 - BilibiliDownloader - INFO - ==================================================
+2026-04-13 20:51:25 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2026-04-13 20:51:25 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2026-04-13 20:51:25 - BilibiliDownloader - INFO - 成功加载 1 个播放列表
+2026-04-13 20:51:25 - BilibiliDownloader - INFO - 播放列表管理器初始化完成
+2026-04-13 20:51:25 - BilibiliDownloader - INFO - 刷新播放列表，共 1 个
+2026-04-13 20:51:25 - BilibiliDownloader - INFO - 主窗口初始化完成
+2026-04-13 20:51:25 - BilibiliDownloader - INFO - 主窗口已显示
+2026-04-13 20:55:31 - BilibiliDownloader - INFO - 程序退出
+2026-04-13 20:55:31 - BilibiliDownloader - INFO - 程序退出，退出码: 0
